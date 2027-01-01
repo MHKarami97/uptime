@@ -1,7 +1,7 @@
 url: https://cafebazaar.ir/app/mhk.chista
-status: up
-code: 200
-responseTime: 1610
-lastUpdated: 2027-01-01T03:36:29.371Z
+status: down
+code: 503
+responseTime: 26
+lastUpdated: 2027-01-01T23:37:43.182Z
 startTime: 2026-08-21T08:29:11.661Z
 generator: Upptime <https://github.com/upptime/upptime>
